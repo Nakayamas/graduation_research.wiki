@@ -1,6 +1,7 @@
-被験者データ（A~D）：20171223
-DTW結果：dtw_result
-水位変化量結果：variation_result
+# データについて
+
+-DTW結果：dtw_result
+-水位変化量結果：variation_result
 
 
 1.　　平均値フィルタ（average_f.py）
