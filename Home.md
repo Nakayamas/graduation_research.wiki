@@ -8,4 +8,4 @@
 
 3. 入水終了点（section.py）
 
-4.　　DTW（dtw.py）
+4. DTW（dtw.py）
